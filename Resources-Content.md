@@ -1,0 +1,1 @@
+https://www.tamr.com/from-devops-to-dataops-by-andy-palmer/
