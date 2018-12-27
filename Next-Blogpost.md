@@ -3,3 +3,8 @@ One of the process of getting answers from your data is using machine learning.
 Let’s pretend that we’ve been asked to create a system that answers the question of whether a drink is wine or beer. This question answering system that we build is called a “model”, and this model is created via a process called “training”. The goal of training is to create an accurate model that answers our questions correctly most of the time. But in order to train a model, we need to collect data to train on. This is where we begin.
 
 ![](https://cdn-images-1.medium.com/max/600/1*NI6zrAL0N98kRV6LU8hl4w.png)
+
+
+#### References
+https://towardsdatascience.com/the-7-steps-of-machine-learning-2877d7e5548e
+
