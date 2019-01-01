@@ -17,13 +17,15 @@ https://towardsdatascience.com/the-7-steps-of-machine-learning-2877d7e5548e
 Source: https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf
 
 <!-- Thanks for taking the time to open an issue and help make the docs better -->
+#### References
 
-## Motivation
+https://cloud.google.com/blog/products/ai-machine-learning/getting-started-kubeflow-pipelines?utm_source=newsletter&utm_medium=email&utm_campaign=2018-december-gcp-newsletter-en
+#### Motivation
 
 <!-- Why should we update our docs? -->
 
 <!-- What should we do instead? -->
 
-## Suggestion
+#### Suggestion
 
 <!-- What should we do instead? -->
