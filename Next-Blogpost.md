@@ -1,4 +1,8 @@
-### 
+### Workflow
+
+Stick to RMarkdown for #rstats. Its works well with RStudio and the RMarkdown format works better with Git than Jupyter’s JSON notebook files. 
+
+### ML 101
 
 One of the process of getting answers from your data is using machine learning.
 
